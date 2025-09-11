@@ -1,6 +1,6 @@
 package application.vehicle;
 
-public abstract class Vehicle {
+public abstract class Vehicle implements VehicleInterface{
     public String modelName;
     public int wheelsCount;
 
@@ -9,6 +9,7 @@ public abstract class Vehicle {
         this.wheelsCount = wheelsCount;
     }
 
+    @Override
     public void updateTyre() {
         System.out.println("Меняем покрышку");
     }
