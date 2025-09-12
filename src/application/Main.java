@@ -16,7 +16,7 @@ public class Main {
                 new Bicycle("bicycle2")
         };
         ServiceStation station = new ServiceStation();
-        for(Transport transport:vehicles){
+        for (Transport transport : vehicles) {
             station.check(transport);
         }
     }
